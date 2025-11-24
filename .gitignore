@@ -9,3 +9,8 @@ wheels/
 # Virtual environments
 .venv
 .env
+
+# Misc
+final.csv
+checkpoint.txt
+allgames.jsonl
